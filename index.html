@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Annual Tech Conference Registration</title>
+<style>
+    /* ===== Global Styling ===== */
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        background-color: #f5f6fa;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+        margin-bottom: 15px;
+        color: #2d3436;
+    }
+
+    p {
+        margin-bottom: 10px;
+    }
+
+    header {
+        background: linear-gradient(90deg, #6c5ce7, #00b894);
+        color: #fff;
+        padding: 30px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* ===== Section Styling ===== */
+    section {
+        max-width: 900px;
+        margin: 20px auto;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+
+    #event-info {
+        background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+    }
+
+    #registration-form {
+        background: linear-gradient(135deg, #81ecec, #74b9ff);
+    }
+
+    #registered-participants {
+        background: linear-gradient(135deg, #55efc4, #00cec9);
+    }
+
+    /* ===== Form Styling ===== */
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    fieldset {
+        border: 2px solid #636e72;
+        padding: 20px;
+        border-radius: 10px;
+        background-color: rgba(255,255,255,0.1);
+    }
+
+    legend {
+        font-weight: bold;
+        padding: 0 10px;
+        color: #2d3436;
+        font-size: 1.1em;
+    }
+
+    label {
+        display: block;
+        margin: 10px 0 5px;
+        font-weight: 600;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 12px 15px;
+        border-radius: 8px;
+        border: 1px solid #636e72;
+        outline: none;
+        transition: 0.3s;
+        font-size: 1em;
+        background-color: #fff;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="tel"]:focus,
+    input[type="date"]:focus,
+    select:focus,
+    textarea:focus {
+        border-color: #6c5ce7;
+        box-shadow: 0 0 8px rgba(108,92,231,0.5);
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+        margin-right: 8px;
+    }
+
+    button {
+        background-color: #6c5ce7;
+        color: #fff;
+        padding: 14px 25px;
+        border: none;
+        border-radius: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        transition: 0.3s;
+        align-self: flex-start;
+    }
+
+    button:hover {
+        background-color: #341f97;
+        transform: scale(1.05);
+    }
+
+    /* ===== Table Styling ===== */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+        background-color: rgba(255,255,255,0.8);
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    th, td {
+        border: 1px solid #2d3436;
+        padding: 12px 10px;
+        text-align: left;
+        transition: 0.3s;
+    }
+
+    th {
+        background-color: #2d3436;
+        color: #fff;
+    }
+
+    tr:hover {
+        background-color: rgba(108,92,231,0.1);
+    }
+
+    /* ===== Footer Styling ===== */
+    footer {
+        background: linear-gradient(90deg, #6c5ce7, #00b894);
+        color: #fff;
+        text-align: center;
+        padding: 25px;
+        margin-top: 20px;
+    }
+
+    /* ===== Responsive ===== */
+    @media(max-width: 768px){
+        section {
+            padding: 20px;
+        }
+        button {
+            width: 100%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Annual Tech Conference 2026 Registration</h1>
+</header>
+
+<section id="event-info">
+    <h2>About the Event</h2>
+    <p>
+        The Annual Tech Conference 2026 is a premier gathering for technology enthusiasts, students, and professionals. Participants will explore topics like <strong>AI, Web Development, Cloud Computing</strong> and <strong>Software Innovations</strong>. Through interactive workshops and expert talks, attendees will gain practical skills, insights into emerging trends, and the chance to network with industry leaders.
+    </p>
+    <p><strong>Date:</strong> March 10, 2026</p>
+    <p><strong>Location:</strong> Grand Hall, City Center</p>
+</section>
+
+<section id="registration-form">
+    <h2>Registration Form</h2>
+    <form id="eventForm">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" required>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" required>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female" required> Female
+            <input type="radio" name="gender" value="Other" required> Other
+        </fieldset>
+
+        <fieldset>
+            <legend>Event Preferences</legend>
+            <label for="eventMode">Event Mode:</label>
+            <select id="eventMode" required>
+                <option value="">Select Mode</option>
+                <option value="Offline">Offline</option>
+                <option value="Online">Online</option>
+            </select>
+
+            <label for="sessions">Preferred Sessions:</label>
+            <textarea id="sessions" rows="3" placeholder="Write your preferred sessions..."></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Declaration</legend>
+            <input type="checkbox" id="declaration" required> I declare that the information provided is accurate.
+        </fieldset>
+
+        <button type="submit">Submit Registration</button>
+    </form>
+</section>
+
+<section id="registered-participants">
+    <h2>Registered Participants</h2>
+    <table id="participantsTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Event Mode</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Participants added dynamically -->
+        </tbody>
+    </table>
+</section>
+
+<footer>
+    <p>Contact Email: support@example.com | Help Desk: +91 9876543210 | Support Timings: 9 AM - 6 PM</p>
+    <p>&copy; 2026 Annual Tech Conference. All rights reserved.</p>
+</footer>
+
+<script>
+    const form = document.getElementById('eventForm');
+    const tableBody = document.querySelector('#participantsTable tbody');
+
+    form.addEventListener('submit', function(e){
+        e.preventDefault();
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const phone = document.getElementById('phone').value;
+        const eventMode = document.getElementById('eventMode').value;
+
+        const newRow = tableBody.insertRow();
+        newRow.insertCell(0).innerText = name;
+        newRow.insertCell(1).innerText = email;
+        newRow.insertCell(2).innerText = phone;
+        newRow.insertCell(3).innerText = eventMode;
+
+        form.reset();
+        alert("Registration successful! 🎉");
+    });
+</script>
+
+</body>
+</html>
